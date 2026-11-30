@@ -1,0 +1,20 @@
+# Build output
+*.exe
+*.out
+*.o
+*.class
+out/
+app
+# Python
+__pycache__/
+*.pyc
+.venv/
+# Local data & editor
+*.db
+*.sqlite*
+.vscode/
+.idea/
+tempCodeRunnerFile*
+# Env
+.env
+.env.*
